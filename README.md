@@ -35,6 +35,8 @@ runtime configuration.
 
 ## Android app
 
+[Demo video](android/docs/meetspot-android-demo.mp4): a live two-person search in the Android app.
+
 `android/` is a native Kotlin + Jetpack Compose client with the same
 functionality as the web app (two-person search, Firebase-backed group rooms,
 profile with Google sign-in and Timeline processing), talking to this same

@@ -9,6 +9,8 @@ Google Timeline processing. It talks to the same backend
 (`meetspot-production`) as the web app — no backend or Firestore rule changes
 were made.
 
+[Demo video](docs/meetspot-android-demo.mp4): a live search against the production backend.
+
 ## Requirements
 
 - Android Studio (Koala+) or the command line with `ANDROID_HOME` set
